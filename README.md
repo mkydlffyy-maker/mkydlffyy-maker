@@ -1,10 +1,10 @@
 # Hey, I'm Harun 👋
 
-### Software Engineering Student · Web Developer in Progress · Cybersecurity Enthusiast
+### Software Engineering Student · IT Enthusiast
 
 I'm a Software Engineering (RPL) student at **SMK Texmaco Semarang, Indonesia**, interested in building web applications and understanding how software works from both the development and security side.
 
-Currently focused on **PHP, MySQL, JavaScript, Python, Git, and web development**, while gradually exploring **Linux, networking, and cybersecurity**.
+Currently focused on **PHP, MySQL, JavaScript, Python, Git, and web development**
 
 ---
 
@@ -17,7 +17,7 @@ Currently focused on **PHP, MySQL, JavaScript, Python, Git, and web development*
 | **Database**        | MySQL · SQL                        |
 | **Version Control** | Git · GitHub                       |
 | **Development**     | VS Code · Laragon                  |
-| **Exploring**       | Linux · Networking · Cybersecurity |
+ 
 
 ---
 
@@ -67,8 +67,6 @@ Building practical web applications and understanding backend systems.
 **Backend & Databases**
 Working with PHP, SQL, MySQL, data processing, and application logic.
 
-**Cybersecurity**
-Learning networking, Linux, web security, and defensive security concepts.
 
 ---
 
@@ -79,8 +77,6 @@ PHP / OOP
 MySQL / SQL
 Git / GitHub
 JavaScript
-Linux & Networking
-Cybersecurity Fundamentals
 ```
 
 ---
