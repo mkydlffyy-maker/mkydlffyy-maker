@@ -1,95 +1,41 @@
-# Hey, I'm Harun 👋
+<div align="center">
 
-### Software Engineering Student · IT Enthusiast
+# Harun.
 
-I'm a Software Engineering (RPL) student at **SMK Texmaco Semarang, Indonesia**, interested in building web applications and understanding how software works from both the development and security side.
+`software engineering student` · `web development`
 
-Currently focused on **PHP, MySQL, JavaScript, Python, Git, and web development**
+building things, breaking things, figuring out why.
 
----
+[repositories](https://github.com/mkydlffyy-maker?tab=repositories) · [projects](https://github.com/mkydlffyy-maker?tab=projects)
 
-## 🧰 Technologies & Tools
-
-| Category            | Technologies                       |
-| ------------------- | ---------------------------------- |
-| **Languages**       | PHP · Python · JavaScript          |
-| **Web**             | HTML · CSS                         |
-| **Database**        | MySQL · SQL                        |
-| **Version Control** | Git · GitHub                       |
-| **Development**     | VS Code · Laragon                  |
- 
+</div>
 
 ---
 
-## 🔨 What I Build
+### `01` / about
 
-I mainly work on small-to-medium projects to practice:
+RPL student based in Indonesia, currently exploring web development and software engineering.
 
-* Web application development
-* Backend logic with PHP
-* Database integration with MySQL
-* Object-Oriented Programming
-* Form handling & input validation
-* Data processing with Python
-* Version control with Git
+Mostly working with PHP, MySQL, JavaScript, and Python. I like building things, experimenting with new ideas, and understanding how stuff works under the hood.
 
-Most repositories here are part of my ongoing process of turning programming concepts into working applications.
+### `02` / stack
 
----
+**Languages**  
+`PHP` `JavaScript` `Python` `HTML` `CSS`
 
-## 🧠 Development Approach
+**Tools & Database**  
+`MySQL` `Git` `GitHub` `VS Code`
 
-```text
-Learn
-  ↓
-Build
-  ↓
-Test
-  ↓
-Break
-  ↓
-Debug
-  ↓
-Understand
-  ↓
-Improve
-```
+### `03` / selected work
 
+A collection of projects built while learning and experimenting with software development.
 
+→ Browse my [repositories](https://github.com/mkydlffyy-maker?tab=repositories).
+
+### `04` / currently
+
+Learning more about backend development, database management, and writing better code.
 
 ---
 
-## 🌐 Areas of Interest
-
-**Web Development**
-Building practical web applications and understanding backend systems.
-
-**Backend & Databases**
-Working with PHP, SQL, MySQL, data processing, and application logic.
-
-
----
-
-## 📈 Current Focus
-
-```text
-PHP / OOP
-MySQL / SQL
-Git / GitHub
-JavaScript
-```
-
----
-
-## ⚡ A Little More About Me
-
-* 🎓 RPL student
-* 💻 Interested in software development and cybersecurity
-* 🛠️ Learn primarily by building projects
-* 🌱 Currently expanding from school projects toward real-world development practices
-
----
-
-### Thanks for visiting 👋
-
-Feel free to explore the repositories below.
+<sub>less talking, more building.</sub>
