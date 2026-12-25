@@ -24,8 +24,6 @@ I'm interested in web development and software engineering. Currently learning h
 
 ---
 
-## Tech Stack
-
 <div align="center">
 
 ## Currently Learning & Exploring
@@ -41,7 +39,14 @@ I'm interested in web development and software engineering. Currently learning h
 </div>
 
 ---
+## Featured Projects
 
+| Project | Description |
+|---|---|
+| [Aplikasi Manajemen Produk](https://github.com/mkydlffyy-maker/aplikasi-manajemen-produk) | Website untuk mengelola data produk menggunakan Laravel. |
+| [PHP OOP Database Kendaraan](https://github.com/mkydlffyy-maker/php-oop-database-kendaraan) | Project PHP OOP dan MySQL untuk mengelola data kendaraan. |
+| [Sistem Wahana Berbasis CRUD](https://github.com/mkydlffyy-maker/Sistem-wahana-berbasis-CRUD) | Program Python sederhana untuk mengelola tiket wahana. |
+| [Website Promosi Produk](https://github.com/mkydlffyy-maker/Website-promosi-produk) | Project website untuk pembelajaran multimedia dalam pengembangan web. |
 
 ## GitHub Stats
 
