@@ -42,16 +42,6 @@ I'm interested in web development and software engineering. Currently learning h
 
 ---
 
-## Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Aplikasi Manajemen Produk](https://github.com/mkydlffyy-maker/aplikasi-manajemen-produk) | Web application for managing products and categories. | Laravel |
-| [PHP OOP Database Kendaraan](https://github.com/mkydlffyy-maker/php-oop-database-kendaraan) | Vehicle and service management using PHP OOP and MySQL. | PHP, MySQL |
-| [Sistem Wahana Berbasis CRUD](https://github.com/mkydlffyy-maker/Sistem-wahana-berbasis-CRUD) | CLI application for managing amusement park tickets. | Python |
-| [Projek Laravel Inventaris](https://github.com/mkydlffyy-maker/ProjekLaravel-Inventaris-Kelas-Lab) | Inventory management project for classroom and laboratory. | Laravel |
-
----
 
 ## GitHub Stats
 
